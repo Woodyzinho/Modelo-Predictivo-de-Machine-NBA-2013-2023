@@ -63,7 +63,7 @@ nba-season-stats-predictor/
 
 1. **Clonar el repositorio e instalar dependencias:**
    ```bash
-   git clone [https://github.com/tu-usuario/nba-season-stats-predictor.git](https://github.com/tu-usuario/nba-season-stats-predictor.git)
+   git clone [https://github.com/woodyizinho/nba-season-stats-predictor.git](https://github.com/woodyizinho/nba-season-stats-predictor.git)
    cd nba-season-stats-predictor
    pip install -r requirements.txt
    ```
